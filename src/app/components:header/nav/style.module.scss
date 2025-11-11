@@ -1,0 +1,45 @@
+$mobile: 600px;
+
+.menu {
+    position: fixed;
+    z-index: 99;
+    right: 0;
+    top: 0;
+    height: 100vh;
+    background: rgb(41, 41, 41);
+    color: white;
+
+    @media (max-width: $mobile) {
+        width: 100vw;
+    }
+
+    .body{
+        padding: 100px;
+        height: 100%;
+        display: flex;
+        justify-content: space-between;
+        flex-direction: column;
+        
+        .nav{
+            display: flex;
+            flex-direction: column;
+            font-size: 56px;
+            gap: 12px;
+            margin-top: 5vh;
+
+            .header{
+                color: rgb(153, 153, 153);
+                text-transform: uppercase;
+                border-bottom: 1px solid rgb(153, 153, 153);
+                font-size: 15px;
+                margin-bottom: 40px;
+            }
+
+            a{
+                text-decoration: none;
+                color: white;
+                font-weight: 300;
+            }
+        }
+    }
+}

@@ -1,0 +1,6 @@
+@import 'tailwindcss';
+
+@font-face {
+    font-family: PP Neue Machina;
+    src: url("../../public/font/NeueMachina_-Light.ttf");
+}
